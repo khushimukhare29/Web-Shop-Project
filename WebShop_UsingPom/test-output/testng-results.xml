@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-16T11:46:55 IST" name="Default suite" finished-at="2026-06-16T11:47:17 IST" duration-ms="21762">
+    <groups>
+    </groups>
+    <test started-at="2026-06-16T11:46:55 IST" name="Default test" finished-at="2026-06-16T11:47:17 IST" duration-ms="21762">
+      <class name="tests.PlaceOrderTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.PlaceOrderTest@7b2bbc3]" started-at="2026-06-16T11:46:55 IST" name="setup" finished-at="2026-06-16T11:46:59 IST" duration-ms="4088" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyMultipleProductSearch()[pri:0, instance:tests.PlaceOrderTest@7b2bbc3]" started-at="2026-06-16T11:46:59 IST" name="verifyMultipleProductSearch" finished-at="2026-06-16T11:47:17 IST" duration-ms="17384" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMultipleProductSearch -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.PlaceOrderTest@7b2bbc3]" started-at="2026-06-16T11:47:17 IST" name="tearDown" finished-at="2026-06-16T11:47:17 IST" duration-ms="240" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.PlaceOrderTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
